@@ -1,0 +1,58 @@
+name: Daily public benefit snapshot
+on:
+  schedule:
+    - cron: '23 18 * * *' # 03:23 KST daily
+  workflow_dispatch:
+concurrency:
+  group: babyquest-policy-pages
+  cancel-in-progress: false
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Offline validation
+        run: node --test tools/policy_snapshot.test.js
+      - name: Collect official public data
+        env:
+          BABYQUEST_PUBLIC_API_KEY: ${{ secrets.BABYQUEST_PUBLIC_API_KEY }}
+        run: node tools/sync_public_policy.js
+      - name: Retain validated snapshot as the next comparison baseline
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/content/policy_snapshot.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public benefit snapshot"
+            git push origin HEAD:main
+          fi
+      - name: Prepare only the public JSON artifact
+        run: |
+          mkdir -p _site
+          cp assets/content/policy_snapshot.json _site/policy_snapshot.json
+          cp PUBLIC_INDEX.html _site/index.html
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: collect
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
