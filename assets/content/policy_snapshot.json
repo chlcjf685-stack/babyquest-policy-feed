@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-17T06:19:05.940Z",
-  "catalogRows": 10858,
+  "fetchedAt": "2026-12-17T22:19:50.676Z",
+  "catalogRows": 10861,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -310,7 +310,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "김해시보건소 건강증진과/0553306933",
-      "sourceUpdatedAt": "20261118160929"
+      "sourceUpdatedAt": "20261217140813"
     },
     {
       "id": "535000000613",
@@ -327,7 +327,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "김해시서부보건소/055-330-8383",
-      "sourceUpdatedAt": "20261116093442"
+      "sourceUpdatedAt": "20261217140817"
     },
     {
       "id": "543000000123",
@@ -2044,7 +2044,7 @@
       "agencyType": "시군구",
       "category": "농림축산어업",
       "contact": "농축산과/055-880-2438",
-      "sourceUpdatedAt": "20261112161609"
+      "sourceUpdatedAt": "20261217140855"
     },
     {
       "id": "322000000107",
@@ -2554,7 +2554,7 @@
       "agencyType": "지방공기업",
       "category": "문화·환경",
       "contact": "엑스포사업팀/054-740-3045",
-      "sourceUpdatedAt": "20261106140133"
+      "sourceUpdatedAt": "20261217151636"
     },
     {
       "id": "558000000309",
@@ -3421,7 +3421,7 @@
       "agencyType": "시군구",
       "category": "농림축산어업",
       "contact": "농정과/041-670-2820",
-      "sourceUpdatedAt": "20261110111407"
+      "sourceUpdatedAt": "20261217151408"
     },
     {
       "id": "496000000107",
@@ -3846,7 +3846,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "건강증진과/061-659-4265",
-      "sourceUpdatedAt": "20261118160942"
+      "sourceUpdatedAt": "20261217145618"
     },
     {
       "id": "B55265700002",
@@ -6124,7 +6124,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "보건소/061-531-3799",
-      "sourceUpdatedAt": "20261111171555"
+      "sourceUpdatedAt": "20261217150902"
     },
     {
       "id": "510000000121",
@@ -7263,7 +7263,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "가족행복과/051-600-4355",
-      "sourceUpdatedAt": "20261109172726"
+      "sourceUpdatedAt": "20261217143433"
     },
     {
       "id": "626000000637",
@@ -9840,14 +9840,14 @@
       "eligibility": "연속해서 현재까지 1년 이상 서대문구에 거주한 고용보험 육아휴직급여 남성수급자\r\n -  육아휴직 대상 자녀도 서대문구에 동시에 주민등록이 되어있어야 함\r\n\r\n※ 고용보험 미가입자(프리랜서, 자영업자, 공무원 등)은 지원제외\r\n  -  6+6부모육아휴직급여 특례 지원(고용보험법 시행령 제95조3 특례적용자)의 경우 특례 종료 후 지원 가능",
       "selection": "",
       "benefit": "○ 지원내용 : 육아휴직기간 1개월당 30만원 지급 \r\n  ※가구당 최대 150만원\r\n  (서대문구 아빠육아휴직장려금 지원 이력이 있는 육아휴직급여 대상 가정의 경우 이전에 지원된 급여분 합쳐서 최대 150만원까지 지원)\r\n\r\n  ※ 6+6 특례급여 관련 꼭 확인해주세요\r\n  - 현재는 6+6제도를 받고 있지 않지만 아기 18개월 내에 혹시라도 계획이 있으십니까?\r\n  -  아기 출생후 18개월 내에 부가 먼저 육아휴직을 시작하여 일반육아휴직급여를 수령 중 또는 후 이어서 모가 육아휴직을 사용할 경우 첫번째 육아휴직자인 부가 받은 일반급여는 특례급여로 전환됩니다. - 사후관리를 통하여 서대문구 아빠육아휴직장려금 환수 예정\r\n\r\n○ 신청기간 : 육아휴직 시작일 이후 1개월부터 종료일 이후 12개월 이내 \r\n\r\n○ 지급일자 : 매월 15일까지 신청 시 당월 말일 지급 / 15일이후 신청 시 익월 말일 지급 \r\n                       \r\n○  문        의 : 서대문구 가족정책과(☎02-330-1834)",
-      "applicationMethod": "정부24온라인신청||방문신청",
+      "applicationMethod": "직접입력",
       "applicationPeriod": "2026.1.2. ~ 예산 소진시까지",
       "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116102&bnefType=all&svcId=312000000315",
       "agency": "서울특별시 서대문구",
       "agencyType": "시군구",
       "category": "보육·교육",
       "contact": "서대문구청 가족정책과/02-330-1834",
-      "sourceUpdatedAt": "20261113142541"
+      "sourceUpdatedAt": "20261217111700"
     },
     {
       "id": "O00023400012",
@@ -10102,7 +10102,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "건강정책과/061-270-4559",
-      "sourceUpdatedAt": "20261112130639"
+      "sourceUpdatedAt": "20261217145353"
     },
     {
       "id": "647000000107",
@@ -14437,7 +14437,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "음성군 보건소 건강증진과 모자보건팀/043-871-2174",
-      "sourceUpdatedAt": "20261112171442"
+      "sourceUpdatedAt": "20261217151429"
     },
     {
       "id": "447000000140",
@@ -19537,7 +19537,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "가족정책과/02-2127-5082",
-      "sourceUpdatedAt": "20261112095632"
+      "sourceUpdatedAt": "20261217143511"
     },
     {
       "id": "135200005015",
@@ -23056,7 +23056,7 @@
       "agencyType": "시군구",
       "category": "보호·돌봄",
       "contact": "여성아동과 가족지원팀/031-790-5635",
-      "sourceUpdatedAt": "20261118180003"
+      "sourceUpdatedAt": "20261217161203"
     },
     {
       "id": "510000000380",
@@ -23673,10 +23673,90 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-17T05:54:35.443Z",
+    "previousFetchedAt": "2026-12-17T06:19:05.940Z",
     "added": [],
-    "updated": [],
+    "updated": [
+      {
+        "id": "305000000113",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "312000000315",
+        "fields": [
+          "applicationMethod",
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "325000000250",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "404000000130",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "447000000157",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "462000000319",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "480000000111",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "481000000113",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "493000000151",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "535000000612",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "535000000613",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "544000000110",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "O00015000024",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      }
+    ],
     "notInLatest": [],
-    "unchangedCount": 1392
+    "unchangedCount": 1379
   }
 }
