@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-17T05:54:35.443Z",
+  "fetchedAt": "2026-12-17T06:19:05.940Z",
   "catalogRows": 10858,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
@@ -23670,5 +23670,13 @@
       "contact": "질병관리청 콜센터/1339",
       "sourceUpdatedAt": "20261019142255"
     }
-  ]
+  ],
+  "changes": {
+    "status": "compared",
+    "previousFetchedAt": "2026-12-17T05:54:35.443Z",
+    "added": [],
+    "updated": [],
+    "notInLatest": [],
+    "unchangedCount": 1392
+  }
 }
