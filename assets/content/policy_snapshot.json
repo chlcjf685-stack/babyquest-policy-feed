@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-17T22:19:50.676Z",
-  "catalogRows": 10861,
+  "fetchedAt": "2026-12-18T22:14:32.315Z",
+  "catalogRows": 10860,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -736,6 +736,23 @@
       "category": "보건·의료",
       "contact": "구로구보건소 건강증진과 모자보건팀/02-2620-7043",
       "sourceUpdatedAt": "20261104134907"
+    },
+    {
+      "id": "353000000199",
+      "title": "[남동구] 난임부부 시술 개인약제비 지원(시술 후 원외약제비 청구)",
+      "type": "현금",
+      "summary": "난임부부 시술비 개인 약제비 지급",
+      "eligibility": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 지원금 잔액이 남은 자(남동구 주민만 가능)",
+      "selection": "",
+      "benefit": "난임부부 시술비 지원대상자(인공, 체외)에게 지원금액 한도내에서 시술과 직접적 관련 있는 원외약  처방 약제비 지급\r\n* 해당 회차의 지원금한도내에서 일부본인부담금, 비급여[의약품안전나라에서 주성분이 프로게스테론(천연)으로, 황체(기) 결함, 호르몬 이상 및 면역학적 요인 등을 보조해 주는 용도로 검색·확인된 약제) 일부 지원\r\n\r\n★ 실제 입금은 시술기관에서 시술비 청구를 완료한 후 지급되므로 2달 정도 소요 될 수 있습니다 ★",
+      "applicationMethod": "정부24온라인신청||방문신청",
+      "applicationPeriod": "상시신청",
+      "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192522&bnefType=all&svcId=353000000199",
+      "agency": "인천광역시 남동구",
+      "agencyType": "시군구",
+      "category": "보건·의료",
+      "contact": "남동구보건소 건강증진과 모자보건팀/032-453-5114",
+      "sourceUpdatedAt": "20261218140942"
     },
     {
       "id": "353000000191",
@@ -11530,7 +11547,7 @@
       "agencyType": "시군구",
       "category": "보육·교육",
       "contact": "보육지원과/02-3423-5855",
-      "sourceUpdatedAt": "20261118175918"
+      "sourceUpdatedAt": "20261218132515"
     },
     {
       "id": "321000000107",
@@ -23673,90 +23690,19 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-17T06:19:05.940Z",
-    "added": [],
+    "previousFetchedAt": "2026-12-17T22:19:50.676Z",
+    "added": [
+      "353000000199"
+    ],
     "updated": [
       {
-        "id": "305000000113",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "312000000315",
-        "fields": [
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "325000000250",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "404000000130",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "447000000157",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "462000000319",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "480000000111",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "481000000113",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "493000000151",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "535000000612",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "535000000613",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "544000000110",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "O00015000024",
+        "id": "322000000125",
         "fields": [
           "sourceUpdatedAt"
         ]
       }
     ],
     "notInLatest": [],
-    "unchangedCount": 1379
+    "unchangedCount": 1391
   }
 }
