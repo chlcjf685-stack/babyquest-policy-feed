@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-22T00:53:07.025Z",
-  "catalogRows": 10859,
+  "fetchedAt": "2026-12-22T23:23:47.743Z",
+  "catalogRows": 10857,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -3268,7 +3268,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "광주시 보건소/031-760-2384",
-      "sourceUpdatedAt": "20261211162504"
+      "sourceUpdatedAt": "20261222163050"
     },
     {
       "id": "554000000208",
@@ -3279,13 +3279,13 @@
       "selection": "",
       "benefit": "○ 지  원  액 : 임신 1회당 20만원\r\n   \r\n○ 지급방식 : 광주사랑카드(지역화폐)로 지급\r\n\r\n○ 사용범위 : 임신부의 건강, 생활 편의 및 산모·육아용품 구입 등\r\n \r\n○ 사  용  처 : 광주시 지역화폐 가맹점(주류·유흥업소는 사용 제한)",
       "applicationMethod": "방문신청",
-      "applicationPeriod": "2027. 1. 1. 부터",
+      "applicationPeriod": "2027. 1. 1. 부터 신청 (임신 확인일부터 출산 전날까지)",
       "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
       "agency": "경기도 광주시",
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "오포건강생활지원센터 건강가족팀/031-760-2427",
-      "sourceUpdatedAt": "20261210131826"
+      "sourceUpdatedAt": "20261222114113"
     },
     {
       "id": "629000000790",
@@ -6022,7 +6022,7 @@
       "agencyType": "광역시도",
       "category": "임신·출산",
       "contact": "대구 중구보건소/053-661-3827||대구 동구보건소/053-662-3232||대구 서구보건소/053-663-3169||대구 남구보건소/053-664-3663||대구 북구보건소/053-665-3253||대구 수성구보건소/053-666-3146||대구 달서구보건소/053-667-5644||대구 달성군보건소/053-668-3134||대구 군위군보건소/054-380-7438",
-      "sourceUpdatedAt": "20261221160539"
+      "sourceUpdatedAt": "20261222111935"
     },
     {
       "id": "368000000497",
@@ -6838,7 +6838,7 @@
       "agencyType": "시군구",
       "category": "보건·의료",
       "contact": "건강증진과/032-880-5416",
-      "sourceUpdatedAt": "20260707141525"
+      "sourceUpdatedAt": "20261222090552"
     },
     {
       "id": "315000000114",
@@ -10714,7 +10714,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "속초시 자치행정과/033-639-1659",
-      "sourceUpdatedAt": "20261028155334"
+      "sourceUpdatedAt": "20261222145025"
     },
     {
       "id": "O00005900001",
@@ -12993,23 +12993,6 @@
       "category": "임신·출산",
       "contact": "여주시보건소 건강증진과 모자보건팀/031-887-3613",
       "sourceUpdatedAt": "20261022135614"
-    },
-    {
-      "id": "570000000104",
-      "title": "여주시 아빠 육아휴직 장려금 지원",
-      "type": "현금",
-      "summary": "육아휴직 중인 남성근로자에게 장려금 지원",
-      "eligibility": "○ 신청일 기준 1년 이상 여주시에 주민등록이 되어있는 3개월 이상 육아휴직 중인 남성근로자로 가구 기준중위소득 150% 이하인 자\r\n(대상자녀도 여주시에 주민등록이 되어있어야 함)\r\n\r\n* 6+6육아휴직특례자 지원제외",
-      "selection": "",
-      "benefit": "○ 지원대상 : 신청일 기준 여주시에 1년 이상 거주하고 있으며, 가구 기준중위소득이 150% 이하인 여주시 남성 근로자(고용보험에 가입되어 있는 3개월 이상 육아휴직자) *6+6육아휴직특례적용 지원제외\r\n○ 지원내용 : 고용보험법 제70조(육아휴직급여)에 따른 월 30만원 (최대5개월) 지급 \r\n   * 월별 육아휴직급여 지급결정통지서를 첨부해야 하므로 육아휴직 5개월 경과 후 신청하시면 더욱 간편합니다.\r\n\r\n○ 지원기준 : 신청일 기준 여주시에 1년 이상 계속하여 주민등록이 되어있는 경우(대상 자녀도 여주시 주민등록이 되어있어야 함), 가구 기준중위소득 150% 이하\r\n\r\n   * 예산 소진 시 사업 종료\r\n\r\n○ 신청기한 : 육아휴직 종료일 이후 1년 이내 신청",
-      "applicationMethod": "정부24온라인신청||직접입력",
-      "applicationPeriod": "상시신청",
-      "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001290&bnefType=all&svcId=570000000104",
-      "agency": "경기도 여주시",
-      "agencyType": "시군구",
-      "category": "보육·교육",
-      "contact": "가족복지과/031-887-2592",
-      "sourceUpdatedAt": "20261201003000"
     },
     {
       "id": "570000000142",
@@ -16562,7 +16545,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "여성가족과/041-521-5374||동남구보건소 /041-521-5038||서북구보건소/041-521-5511(5937)",
-      "sourceUpdatedAt": "20261028085847"
+      "sourceUpdatedAt": "20261222092339"
     },
     {
       "id": "452000000169",
@@ -17534,23 +17517,6 @@
       "sourceUpdatedAt": "20261027131749"
     },
     {
-      "id": "312000000125",
-      "title": "임신축하금 지원",
-      "type": "현금",
-      "summary": "출산예정일 1년 전부터 현재까지 계속하여 서대문구에 주민등록을 두고 실제 거주 임신부지원",
-      "eligibility": "♥ 신청대상 : 출산예정일을 기준으로 1년 전부터 신청일 현재까지 계속하여 서대문구에 주민등록을 두고 실제 거주하고 있는 임산부\r\n   - 소득, 재산 기준 없음\r\n♥ 신청기간 : 출산예정일 전일까지(출산전이어야 함)",
-      "selection": "",
-      "benefit": "- 현금지원 : 단태아 30만원, 쌍둥이 60만원, 세쌍둥이 이상 90만원",
-      "applicationMethod": "방문신청||직접입력",
-      "applicationPeriod": "상시신청",
-      "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2108203&bnefType=all&svcId=312000000125",
-      "agency": "서울특별시 서대문구",
-      "agencyType": "시군구",
-      "category": "임신·출산",
-      "contact": "서대문구보건소 임신출산상담실/02-330-3818||서대문구보건소 임신출산상담실/02-330-1785",
-      "sourceUpdatedAt": "20261222000000"
-    },
-    {
       "id": "397000000142",
       "title": "임신축하금 지원",
       "type": "기타",
@@ -18085,14 +18051,14 @@
       "eligibility": "본인 또는 배우자가 출산한 만 7세 미만의 아동을 양육하면서 신청일 기준으로 1년 전부터 계속하여 광진구에 주민등록을 두고 거주하는 장애인(2022.7. 조례개정)",
       "selection": "",
       "benefit": "양육지원금은 신청을 한 날이 속하는 달부터 7세가 되는 날이 속하는 달의 전달까지 매월 10만원 지급",
-      "applicationMethod": "정부24온라인신청||방문신청",
+      "applicationMethod": "방문신청",
       "applicationPeriod": "상시신청",
       "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001588&bnefType=all&svcId=304000000105",
       "agency": "서울특별시 광진구",
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "광진구 장애인복지과/02-450-7626",
-      "sourceUpdatedAt": "20261030152155"
+      "sourceUpdatedAt": "20261222105207"
     },
     {
       "id": "318000000401",
@@ -18806,7 +18772,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "주민복지과/033-440-2323",
-      "sourceUpdatedAt": "20260907102544"
+      "sourceUpdatedAt": "20261222112025"
     },
     {
       "id": "360000000103",
@@ -22308,7 +22274,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "평택보건소 건강증진과/031-8024-4357||송탄보건소 건강증진과/031-8024-7292||평택보건소 안중보건지소/031-8024-8635",
-      "sourceUpdatedAt": "20260810133245"
+      "sourceUpdatedAt": "20261222105119"
     },
     {
       "id": "645000000112",
@@ -22971,7 +22937,7 @@
       "agencyType": "시군구",
       "category": "생활안정",
       "contact": "파주시청 여성가족과/0319404492",
-      "sourceUpdatedAt": "20261111154400"
+      "sourceUpdatedAt": "20261222112912"
     },
     {
       "id": "391000000549",
@@ -23464,7 +23430,7 @@
       "agencyType": "광역시도",
       "category": "보육·교육",
       "contact": "복지가족국 복지정책과/064-710-2875||제주시청 주민복지과/064-728-2512||서귀포시청 주민복지과/064-760-2522",
-      "sourceUpdatedAt": "20261027112046"
+      "sourceUpdatedAt": "20261222105850"
     },
     {
       "id": "449000000147",
@@ -23690,19 +23656,62 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-20T21:49:09.646Z",
+    "previousFetchedAt": "2026-12-22T00:53:07.025Z",
     "added": [],
     "updated": [
       {
-        "id": "306000000220",
+        "id": "304000000105",
+        "fields": [
+          "applicationMethod",
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "351050000119",
         "fields": [
           "sourceUpdatedAt"
         ]
       },
       {
-        "id": "312000000125",
+        "id": "391000000117",
         "fields": [
-          "applicationMethod",
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "406000000538",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "423000000481",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "431000000118",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "449000000142",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "554000000208",
+        "fields": [
+          "applicationPeriod",
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "554000000209",
+        "fields": [
           "sourceUpdatedAt"
         ]
       },
@@ -23713,34 +23722,16 @@
         ]
       },
       {
-        "id": "647000000171",
+        "id": "650000000263",
         "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "647000000176",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "647000000186",
-        "fields": [
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "647000000193",
-        "fields": [
-          "title",
-          "eligibility",
           "sourceUpdatedAt"
         ]
       }
     ],
-    "notInLatest": [],
-    "unchangedCount": 1386
+    "notInLatest": [
+      "312000000125",
+      "570000000104"
+    ],
+    "unchangedCount": 1380
   }
 }
