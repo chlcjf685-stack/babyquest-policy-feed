@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-23T23:19:38.989Z",
-  "catalogRows": 10856,
+  "fetchedAt": "2026-12-24T23:07:49.480Z",
+  "catalogRows": 10849,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -3285,7 +3285,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "광주시 보건소/031-760-2427",
-      "sourceUpdatedAt": "20261223104442"
+      "sourceUpdatedAt": "20261224090707"
     },
     {
       "id": "629000000790",
@@ -9429,17 +9429,17 @@
       "title": "산후 조리비 지원",
       "type": "현금",
       "summary": "출산가정에 산후조리비 지원",
-      "eligibility": "○ 출생일 기준 1년 전부터 부 또는 모가 영주시 관내 주민등록을 두고 실제 거주한 출산가정",
+      "eligibility": "○ 출생일 기준 6개월 전부터 신청월 말일까지 부 또는 모가 영주시에 주소를 두고 거주하며 출생아의 주소지를 영주시로 등록한 가정('27.1.1. 이후 출생아부터 적용)\r\n※ 신청일 기준 주민등록기간이 6개월 미만인 경우, 6개월이 경과한 날부터 지원 가능",
       "selection": "",
-      "benefit": "○ 출산산모 1인당 산후조리비 100만원 지원",
-      "applicationMethod": "방문신청",
+      "benefit": "○ 출산산모 1인당 산후조리비 150만원 지원",
+      "applicationMethod": "정부24온라인신청||방문신청",
       "applicationPeriod": "상시신청",
       "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004891&bnefType=all&svcId=509000000117",
       "agency": "경상북도 영주시",
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "영주시보건소 보건위생과 출산장려팀/054-639-5742",
-      "sourceUpdatedAt": "20261023172834"
+      "sourceUpdatedAt": "20261224164543"
     },
     {
       "id": "467000000120",
@@ -10595,7 +10595,7 @@
       "agencyType": "시군구",
       "category": "보육·교육",
       "contact": "아동보육과/031-760-2848",
-      "sourceUpdatedAt": "20261113174647"
+      "sourceUpdatedAt": "20261224150511"
     },
     {
       "id": "506000000111",
@@ -10884,7 +10884,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "시흥시보건소/0313105850",
-      "sourceUpdatedAt": "20261127092730"
+      "sourceUpdatedAt": "20261224132238"
     },
     {
       "id": "490000000113",
@@ -13825,7 +13825,7 @@
       "agencyType": "시군구",
       "category": "보육·교육",
       "contact": "성평등정책과/031-310-6890",
-      "sourceUpdatedAt": "20261124185459"
+      "sourceUpdatedAt": "20261224101246"
     },
     {
       "id": "414000000428",
@@ -15732,6 +15732,23 @@
       "sourceUpdatedAt": "20261110140311"
     },
     {
+      "id": "305000000286",
+      "title": "임산부 및 배우자 백일해 예방접종 지원",
+      "type": "서비스(의료)",
+      "summary": "임산부 및 배우자 백일해 예방접종 지원",
+      "eligibility": "○ 동대문구민(주민등록상 주소지, 외국인의 경우 등록된 체류지 기준) 중\r\n - 임신 27~36주 임신부 또는 출산 후 2개월 이내 산모\r\n - 해당 임산부의 배우자(부부 모두 동대문구민인 경우에 한함)\r\n※ 외국인의 경우 부부 중 1명 이상이 대한민국 국적이어야 지원 가능",
+      "selection": "",
+      "benefit": "○ 임산부 및 배우자 백일해(Tdap) 무료 예방접종 지원\r\n - 임신부 : 매 임신 시 1회\r\n - 산모 및 배우자 : 최근 10년 이내 백일해(Tdap) 백신 접종력이 없는 경우 1회\r\n\r\n○ 접종기관\r\n - 관내 지정 위탁의료기관",
+      "applicationMethod": "방문신청",
+      "applicationPeriod": "2027. 1. 6.  ~ 2027. 12. 31.",
+      "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168602&bnefType=all&svcId=305000000286",
+      "agency": "서울특별시 동대문구",
+      "agencyType": "시군구",
+      "category": "보건·의료",
+      "contact": "동대문구보건소 예방접종실/02-2127-5421||동대문구보건소 예방접종실/02-2127-4942",
+      "sourceUpdatedAt": "20261224140900"
+    },
+    {
       "id": "471000000122",
       "title": "임산부 및 영유아 건강관리 지원",
       "type": "현물",
@@ -17175,23 +17192,6 @@
       "category": "보건·의료",
       "contact": "대전중구보건소 예방접종실/042-288-8100",
       "sourceUpdatedAt": "20261221000000"
-    },
-    {
-      "id": "305000000286",
-      "title": "임신부 백일해 예방접종 지원",
-      "type": "서비스(의료)",
-      "summary": "임신부 백일해 예방접종 지원",
-      "eligibility": "접종일 현재 동대문구에 주민등록을 두고 있는\r\n임신 27주 이상 36주 이내의 임신부 및\r\n임신기간에 접종하지 않은 분만 2주 이내 산모",
-      "selection": "",
-      "benefit": "접종일 현재 동대문구에 주민등록을 두고 있는\r\n임신 27주 이상 36주 이내의 임신부 및\r\n임신기간에 접종하지 않은 분만 2주 이내 산모에게 백일해 백신 접종",
-      "applicationMethod": "방문신청",
-      "applicationPeriod": "상시신청",
-      "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168602&bnefType=all&svcId=305000000286",
-      "agency": "서울특별시 동대문구",
-      "agencyType": "시군구",
-      "category": "보건·의료",
-      "contact": "동대문구보건소 예방접종실/02-2127-4942",
-      "sourceUpdatedAt": "20261104092632"
     },
     {
       "id": "470000000122",
@@ -21186,7 +21186,7 @@
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "아동보육과/031-760-2848",
-      "sourceUpdatedAt": "20261113174115"
+      "sourceUpdatedAt": "20261224150426"
     },
     {
       "id": "558000000112",
@@ -23656,51 +23656,14 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-22T23:23:47.743Z",
+    "previousFetchedAt": "2026-12-23T23:19:38.989Z",
     "added": [],
     "updated": [
       {
-        "id": "361000000114",
+        "id": "305000000286",
         "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "394000000129",
-        "fields": [
+          "title",
           "summary",
-          "eligibility",
-          "benefit",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "397000000140",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "508000000698",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "547000000142",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000205",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000208",
-        "fields": [
           "eligibility",
           "benefit",
           "applicationPeriod",
@@ -23709,21 +23672,46 @@
         ]
       },
       {
-        "id": "554000000209",
+        "id": "401000000110",
         "fields": [
-          "eligibility",
-          "benefit",
           "sourceUpdatedAt"
         ]
       },
       {
-        "id": "627000000120",
+        "id": "401000000489",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "509000000117",
+        "fields": [
+          "eligibility",
+          "benefit",
+          "applicationMethod",
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "554000000103",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "554000000119",
+        "fields": [
+          "sourceUpdatedAt"
+        ]
+      },
+      {
+        "id": "554000000208",
         "fields": [
           "sourceUpdatedAt"
         ]
       }
     ],
     "notInLatest": [],
-    "unchangedCount": 1382
+    "unchangedCount": 1384
   }
 }
