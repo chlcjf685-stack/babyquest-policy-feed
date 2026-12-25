@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-24T23:07:49.480Z",
-  "catalogRows": 10849,
+  "fetchedAt": "2026-12-25T23:05:50.915Z",
+  "catalogRows": 10850,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -23656,62 +23656,10 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-23T23:19:38.989Z",
+    "previousFetchedAt": "2026-12-24T23:07:49.480Z",
     "added": [],
-    "updated": [
-      {
-        "id": "305000000286",
-        "fields": [
-          "title",
-          "summary",
-          "eligibility",
-          "benefit",
-          "applicationPeriod",
-          "contact",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "401000000110",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "401000000489",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "509000000117",
-        "fields": [
-          "eligibility",
-          "benefit",
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000103",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000119",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000208",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      }
-    ],
+    "updated": [],
     "notInLatest": [],
-    "unchangedCount": 1384
+    "unchangedCount": 1391
   }
 }
