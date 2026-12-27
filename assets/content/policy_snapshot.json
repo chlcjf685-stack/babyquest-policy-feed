@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-26T22:10:43.037Z",
-  "catalogRows": 10852,
+  "fetchedAt": "2026-12-27T22:32:14.921Z",
+  "catalogRows": 10860,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -19513,14 +19513,14 @@
       "eligibility": "2025. 1. 1.이후 출생아로 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주하고 있는 부모 또는 보호자",
       "selection": "",
       "benefit": "첫돌축하금 지원\r\n지원연령 : 2025. 1. 1.이후 출생아\r\n지원대상 : 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구에 거주하고 있는 부모 또는 보호자\r\n신청방법 : 출생일 기준 1년 경과 후 6개월 이내 동주민센터 방문 접수\r\n지원내용 : 첫째 둘째 셋째 100만원/넷째 200만원/다섯째 이상 300만원 ※지급형태: 광진사랑상품권",
-      "applicationMethod": "정부24온라인신청||방문신청",
+      "applicationMethod": "방문신청",
       "applicationPeriod": "출생일 기준 1년 경과 후 6개월 이내",
       "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001591&bnefType=all&svcId=304000000108",
       "agency": "서울특별시 광진구",
       "agencyType": "시군구",
       "category": "임신·출산",
       "contact": "광진구 가정복지과/02-450-7079",
-      "sourceUpdatedAt": "20261204003000"
+      "sourceUpdatedAt": "20261227121504"
     },
     {
       "id": "305000000113",
@@ -23673,22 +23673,18 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-25T23:05:50.915Z",
-    "added": [
-      "315000000278"
-    ],
+    "previousFetchedAt": "2026-12-26T22:10:43.037Z",
+    "added": [],
     "updated": [
       {
-        "id": "647000000186",
+        "id": "304000000108",
         "fields": [
-          "summary",
-          "eligibility",
-          "benefit",
+          "applicationMethod",
           "sourceUpdatedAt"
         ]
       }
     ],
     "notInLatest": [],
-    "unchangedCount": 1390
+    "unchangedCount": 1391
   }
 }
