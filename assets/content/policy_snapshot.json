@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "source": "행정안전부 대한민국 공공서비스(혜택) 정보",
   "sourceUrl": "https://www.data.go.kr/data/15113968/openapi.do",
-  "fetchedAt": "2026-12-31T23:47:14.511Z",
-  "catalogRows": 10857,
+  "fetchedAt": "2027-01-01T23:55:08.112Z",
+  "catalogRows": 10865,
   "scope": "서비스명 육아 관련 키워드 기준 선별; 지원 자격 판정 아님",
   "items": [
     {
@@ -12927,6 +12927,23 @@
       "sourceUpdatedAt": "20260424111334"
     },
     {
+      "id": "570000000116",
+      "title": "여주시 다자녀 가정 입학축하금 지원",
+      "type": "기타",
+      "summary": "다자녀 가정에 초중고 입학축하금 지원",
+      "eligibility": "○ 입학일 현재 시에 주민등록을 두고, 초중고에 입학하는 자녀와 함께 실제 시에 거주하는 다자녀 가정의 부 또는 모(신청 익월 15일 경 지급)",
+      "selection": "",
+      "benefit": "2자녀 이상 가정의 초·중·고 입학 자녀 1인당 입학축하금 지원",
+      "applicationMethod": "정부24온라인신청||방문신청",
+      "applicationPeriod": "상시신청",
+      "officialUrl": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003308&bnefType=all&svcId=570000000116",
+      "agency": "경기도 여주시",
+      "agencyType": "시군구",
+      "category": "보육·교육",
+      "contact": "여주시청 가족복지과/031-887-2588",
+      "sourceUpdatedAt": "20270102003001"
+    },
+    {
       "id": "570000000126",
       "title": "여주시 다자녀장려금 지원",
       "type": "현금",
@@ -23622,105 +23639,12 @@
   ],
   "changes": {
     "status": "compared",
-    "previousFetchedAt": "2026-12-30T23:50:42.621Z",
+    "previousFetchedAt": "2026-12-31T23:47:14.511Z",
     "added": [
-      "631000000726"
+      "570000000116"
     ],
-    "updated": [
-      {
-        "id": "308000000268",
-        "fields": [
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "365000000390",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "403000000105",
-        "fields": [
-          "eligibility",
-          "benefit",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "403000000130",
-        "fields": [
-          "eligibility",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "403000000144",
-        "fields": [
-          "eligibility",
-          "benefit",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "403000000151",
-        "fields": [
-          "eligibility",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "421100000005",
-        "fields": [
-          "summary",
-          "benefit",
-          "contact",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "467000000114",
-        "fields": [
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "509000000117",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000208",
-        "fields": [
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "554000000209",
-        "fields": [
-          "applicationMethod",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "628000000735",
-        "fields": [
-          "eligibility",
-          "sourceUpdatedAt"
-        ]
-      },
-      {
-        "id": "628000000744",
-        "fields": [
-          "sourceUpdatedAt"
-        ]
-      }
-    ],
+    "updated": [],
     "notInLatest": [],
-    "unchangedCount": 1375
+    "unchangedCount": 1389
   }
 }
